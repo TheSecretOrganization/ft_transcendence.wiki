@@ -6,3 +6,6 @@
 
 ## Tournement
 * How to manage tournement data?
+
+## Game
+* How to store game data while their are ongoing
