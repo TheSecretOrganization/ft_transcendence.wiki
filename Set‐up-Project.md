@@ -13,27 +13,34 @@ Make sure you have Python installed:
 ```
 python3 --version
 ```
-Install your venv:
+To create and activate the virtual environment:
  ```
 python3 -m venv venv
 source venv/bin/activate
+```
+Once the virtual environment is active, upgrade pip and install the required dependencies:
+```
 pip install --upgrade pip
 pip install -r django/conf/requirements.txt
 ```
-If `python3` doesn't work, try with `python`.
+If you encounter issues with missing dependencies, ensure `python3-venv` is installed.
+
+**Note:** If `python3` doesn't work, try with `python`.
 
 ## Start the project
+To start the project, simply run:
 ```
 docker compose up
 ```
-For developpement start with the watch flag:
+For **development mode**, where Docker watches for file changes and reloads, use:
 ```
 docker compose up -w
 ```
-To rebuild the containers use:
+If you’ve made changes to the Dockerfile or dependencies (like adding new packages), it’s necessary to **rebuild** the containers with:
 ```
 docker compose up --build
 ```
+**Tip:** Rebuilding the containers ensures that Docker applies all changes to dependencies or the Docker configuration itself. If you haven’t modified the Docker configuration, a rebuild isn’t necessary.
 
 ## Stop the project
 To stop the containers just press `Ctrl + c`.
@@ -45,7 +52,7 @@ If you want to remove the volumes use:
 ```
 docker compose --volumes
 ```
-It migth happens that you'll get a warning about oprhans process, if so use:
+ It might happen that you’ll get a warning about orphaned processes. To correct this use:
 ```
 docker compose --remove-orphans
 ```
