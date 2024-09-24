@@ -27,6 +27,12 @@ If you encounter issues with missing dependencies, ensure `python3-venv` is inst
 
 **Note:** If `python3` doesn't work, try with `python`.
 
+## Set-up Env file
+```
+cp .env.template .env
+```
+**Do not push** the `.env` file to version control.
+
 ## Start the project
 To start the project, simply run:
 ```
