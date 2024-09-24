@@ -9,6 +9,11 @@ cd ft_transcendence
 ```
 
 ## Create Python Venv
+Make sure you have Python installed:
+```
+python3 --version
+```
+Install your venv:
  ```
 python3 -m venv venv
 source venv/bin/activate
