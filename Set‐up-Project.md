@@ -18,11 +18,17 @@ pip install -r django/conf/requirements.txt
 If `python3` doesn't work, try with `python`.
 
 ## Start the project
-`docker compose up`
+```
+docker compose up
+```
 For developpement start with the watch flag:
-`docker compose up -w`
+```
+docker compose up -w
+```
 To rebuild the containers use:
-`docker compose up --build`
+```
+docker compose up --build
+```
 
 ## Stop the project
 To stop the containers just press `Ctrl + c`.
@@ -31,7 +37,11 @@ To down the container use:
 docker compose down
 ```
 If you want to remove the volumes use:
-```docker compose --volumes```
+```
+docker compose --volumes
+```
 It migth happens that you'll get a warning about oprhans process, if so use:
-```docker compose --remove-orphans```
+```
+docker compose --remove-orphans
+```
 
