@@ -33,6 +33,14 @@ cp .env.template .env
 ```
 **Do not push** the `.env` file to version control.
 
+## Configure 42oauth env variables
+### Create a 42 application
+Go to [42 applications page](https://profile.intra.42.fr/oauth/applications) then register a new one. For all the first fields, they are up to you. For the `Redirect URI` field, the value *must* be `https://localhost:4443/authorize`. Leave the scope as default.
+
+### Set env variables
+On you application page copy the `UID` to `OAUTH_UID` and the `SECRET` to `OAUTH_SECRET` in the `.env` file.
+
+
 ## Start the project
 To start the project, simply run:
 ```
