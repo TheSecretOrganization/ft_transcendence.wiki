@@ -6,4 +6,4 @@
 
 * [Can i use](https://caniuse.com/)
 * [Bootstrap features examples](https://getbootstrap.com/docs/5.3/examples/#snippets)
-* [Drop down menu JS (Bootstrap)] (https://getbootstrap.com/docs/3.3/javascript/#dropdowns)
+* [Drop down menu JS - Bootstrap] (https://getbootstrap.com/docs/3.3/javascript/#dropdowns)
