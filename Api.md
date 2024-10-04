@@ -17,4 +17,4 @@ route: `/friends`
 |`/invite`|POST|`target`|Send a friend invite to the target by his username from the currently logged user.|
 |`/accept`|POST|`invite_id`|Accept the friend invite corresponding to the `invite_id`.|
 |`/deny`|POST|`invite_id`|Deny the friend invite corresponding to the `invite_id`.|
-|`/delete`|POST|`invite_id`|Set the invite status to `DELETED` corresponding to the `invite_id`.|
+|`/delete`|POST|`invite_id`|Set the invite status corresponding to the `invite_id` to `DELETED`.|
