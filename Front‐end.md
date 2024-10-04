@@ -8,3 +8,4 @@
 * [Bootstrap features examples](https://getbootstrap.com/docs/5.3/examples/#snippets)
 * [Drop down menu JS - Bootstrap](https://getbootstrap.com/docs/3.3/javascript/#dropdowns)
 * [What's available with bootstrap ?](https://getbootstrap.com/docs/5.0/examples/cheatsheet/)
+* [Test out the front on different resolutions](https://imvenx.github.io/multiglancer/#/)
