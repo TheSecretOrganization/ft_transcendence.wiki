@@ -83,3 +83,19 @@ details, accessible to logged-in users.
 * Implement data visualization techniques, such as charts and graphs, to present statistics in a clear and visually appealing manner.
 * Allow users to access and explore their own gaming history and performance metrics conveniently.
 * Feel free to add any metrics you deem useful.
+
+## Devops
+### Infrastructure Setup with ELK - Major
+* Deploy Elasticsearch to efficiently store and index log data, making it easily searchable and accessible.
+* Configure Logstash to collect, process, and transform log data from various sources and send it to Elasticsearch.
+* Set up Kibana for visualizing log data, creating dashboards, and generating insights from log events.
+* Define data retention and archiving policies to manage the storage of log data effectively.
+* Implement security measures to protect log data and access to the ELK stack components.
+
+## Gaming
+### Game Customization Options - Minor
+* See in _Gameplay and user experience_.
+
+## Accessibility
+
+## Server-Side Pong
