@@ -26,9 +26,7 @@
 ***
 
 # Modules
-
 ## Web
-
 ### Use a Framework as backend - Major
 * Use Django for the backend.
 
@@ -41,7 +39,6 @@
 ***
 
 ## User Management
-
 ### Standard user management, authentication, users across tournaments - Major
 Users can subscribe to the website in a secure way.
 * Registered users can log in in a secure way.
@@ -61,7 +58,6 @@ details, accessible to logged-in users.
 * Ensure the secure exchange of authentication tokens and user information between the web application and the authentication provider. _**(auth with 42 only for one user, is that ok ?)**_
 
 ## Gameplay and user experience
-
 ### Remote players - Major
 * Play on two separated computer.
 
@@ -80,7 +76,6 @@ details, accessible to logged-in users.
 * The user should be able to access other players profiles through the chat interface. _**(does this work ?)**_
 
 ## AI-Algo
-
 ### User and Game Stats Dashboards - Minor
 * Create user-friendly dashboards that provide users with insights into their own gaming statistics.
 * Develop a separate dashboard for game sessions, showing detailed statistics, outcomes, and historical data for each match.
