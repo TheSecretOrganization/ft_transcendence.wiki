@@ -27,12 +27,15 @@
 
 # Modules
 
-## Use a Framework as backend - Major
+## Web
+
+### Use a Framework as backend - Major
 * Use Django for the backend.
 
-## Use a front-end framework or toolkit - Minor
+### Use a front-end framework or toolkit - Minor
 * Use Bootstrap toolkit to build frontend.
 
-## Use a database for the backend and more - Minor
+### Use a database for the backend and more - Minor
 * "The designated database for all DB instances in your project is PostgreSQL" **(Redis ok for caching ?)**
 
+***
