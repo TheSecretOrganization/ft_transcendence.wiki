@@ -12,7 +12,7 @@
 * Compatible with LTS Google Chrome.
 * No unhandled errors and no warnings.
 * Single command line to run an autonomous container `docker compose up --build`.
-* Local Play: "Both players will use the same keyboard" (mouse authorized ?).
+* Local Play: "Both players will use the same keyboard" **(mouse authorized ?)**.
 * Tournament: "This tournament will consist of multiple players who can take turns playing against each other. You have flexibility in how you implement the tournament, but it must clearly display who is playing against whom and the order of the players." "There must be a matchmaking system: the tournament system organize the matchmaking of the participants, and announce the next fight."
 * Game : "All players must adhere to the same rules, which includes having identical paddle speed." "While the visual aesthetics can vary, it must still capture the essence of the original Pong".
 * Any password stored in your database, if applicable, must be hashed.
@@ -24,4 +24,17 @@
 * No `.env` file, env variables, API keys, credentials in version control.
 
 ***
+
+#Use a Framework as backend - Major
+* Use Django for the backend.
+
+***
+
+#Use a front-end framework or toolkit - Minor
+* Use Bootstrap toolkit to build frontend.
+
+***
+
+#Use a database for the backend and more - Minor
+* "The designated database for all DB instances in your project is PostgreSQL" **(Redis ok for caching ?)**
 
