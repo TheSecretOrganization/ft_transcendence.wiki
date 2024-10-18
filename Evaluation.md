@@ -39,3 +39,16 @@
 * "The designated database for all DB instances in your project is PostgreSQL" **(Redis ok for caching ?)**
 
 ***
+
+## User Management
+
+### Standard user management, authentication, users across tournaments - Major
+Users can subscribe to the website in a secure way.
+* Registered users can log in in a secure way.
+* Users can select a unique display name to play the tournaments. ** (unique usename ok ?) **
+* Users can update their information.
+* Users can upload an avatar, with a default option if none is provided.
+* Users can add others as friends and view their online status. **(online status done ?)**
+* User profiles display stats, such as wins and losses.
+* Each user has a Match History including 1v1 games, dates, and relevant
+details, accessible to logged-in users.
