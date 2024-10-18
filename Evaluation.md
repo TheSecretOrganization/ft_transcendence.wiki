@@ -58,6 +58,33 @@ details, accessible to logged-in users.
 * Integrate the authentication system, allowing users to securely sign in.
 * Obtain the necessary credentials and permissions from the authority to enable a secure login.
 * Implement user-friendly login and authorization flows that adhere to best practices and security standards.
-* Ensure the secure exchange of authentication tokens and user information between the web application and the authentication provider. _** (auth with 42 only for one user, is that ok ?) **_
+* Ensure the secure exchange of authentication tokens and user information between the web application and the authentication provider. _**(auth with 42 only for one user, is that ok ?)**_
 
 ## Gameplay and user experience
+
+### Remote players - Major
+* Play on two separated computer.
+
+### Game Customization Options - Minor
+* Offer customization features, such as power-ups, attacks, or different maps, that enhance the gameplay experience.
+* Allow users to choose a default version of the game with basic features if they prefer a simpler experience.
+* Ensure that customization options are available and applicable to all games offered on the platform.
+* Implement user-friendly settings menus or interfaces for adjusting game parameters.
+* Maintain consistency in customization features across all games to provide a unified user experience.
+
+### Live Chat - Major
+* The user should be able to send direct messages to other users.
+* The user should be able to block other users. This way, they will see no more messages from the account they blocked.
+* The user should be able to invite other users to play a Pong game through the chat interface. (copy room-id _**should maybe copy the url ?)**_
+* The tournament system should be able to warn users expected for the next game. _**(display the name of users in game or add time before redirection to room ?)**_
+* The user should be able to access other players profiles through the chat interface. _**(does this work ?)**_
+
+## AI-Algo
+
+### User and Game Stats Dashboards - Minor
+* Create user-friendly dashboards that provide users with insights into their own gaming statistics.
+* Develop a separate dashboard for game sessions, showing detailed statistics, outcomes, and historical data for each match.
+* Ensure that the dashboards offer an intuitive and informative user interfac for tracking and analyzing data.
+* Implement data visualization techniques, such as charts and graphs, to present statistics in a clear and visually appealing manner.
+* Allow users to access and explore their own gaming history and performance metrics conveniently.
+* Feel free to add any metrics you deem useful.
