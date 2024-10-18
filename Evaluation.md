@@ -8,19 +8,19 @@
 ***
 
 # Mandatory
-* SPA, Back and Forward buttons.
-* Compatible with LTS Google Chrome
-* No unhandled errors and no warnings
-* Single command line to run an autonomous container `docker compose up --build`
-* Local Play: "Both players will use the same keyboard"
+* SPA, Back and Forward buttons must work.
+* Compatible with LTS Google Chrome.
+* No unhandled errors and no warnings.
+* Single command line to run an autonomous container `docker compose up --build`.
+* Local Play: "Both players will use the same keyboard" (mouse authorized ?).
 * Tournament: "This tournament will consist of multiple players who can take turns playing against each other. You have flexibility in how you implement the tournament, but it must clearly display who is playing against whom and the order of the players." "There must be a matchmaking system: the tournament system organize the matchmaking of the participants, and announce the next fight."
-* Game : "All players must adhere to the same rules, which includes having identical paddle speed." "While the visual aesthetics can vary, it must still capture the essence of the original Pong"
+* Game : "All players must adhere to the same rules, which includes having identical paddle speed." "While the visual aesthetics can vary, it must still capture the essence of the original Pong".
 * Any password stored in your database, if applicable, must be hashed.
 * Protection against SQL / XSS Injection.
-* Use HTTPS / WSS
+* Use HTTPS / WSS.
 * Form of validation for forms and any user input, in front or backend.
 * Protect all API routes.
-* Use a strong password hashing algorithm
+* Use a strong password hashing algorithm.
 * No `.env` file, env variables, API keys, credentials in version control.
 
 ***
