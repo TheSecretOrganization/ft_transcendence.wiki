@@ -129,6 +129,6 @@ an API - Major
 ***
 
 # Points
-* Major:
-* Minor
-### Total: 
+* Major: 7
+* Minor 7
+### Total: 10.75 / 9.5
