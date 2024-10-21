@@ -111,12 +111,6 @@ details, accessible to logged-in users.
 - [ ] Consider using language packs or localization libraries to simplify the translation process and maintain consistency across different languages.
 - [ ] Allow users to set their preferred language as a default choice for subsequent visits to the website.
 
-### Server-Side Rendering (SSR) Integration - Minor
-- [ ] Implement SSR to improve the website’s loading speed and overall performance.
-- [ ] Ensure that content is pre-rendered on the server and delivered to users’browsers for faster initial page loads.
-- [ ] Optimize SEO by providing search engines with pre-rendered HTML content.
-- [ ] Maintain a consistent user experience while benefiting from the advantages of SSR.
-
 ## Server-Side Pong
 ### Replacing Basic Pong with Server-Side Pong and Implementing an API - Major
 - [ ] Develop server-side logic for the Pong game to handle gameplay, ball movement, scoring, and player interactions.
