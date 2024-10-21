@@ -118,8 +118,7 @@ details, accessible to logged-in users.
 - [ ] Maintain a consistent user experience while benefiting from the advantages of SSR.
 
 ## Server-Side Pong
-### Replacing Basic Pong with Server-Side Pong and Implementing
-an API - Major
+### Replacing Basic Pong with Server-Side Pong and Implementing an API - Major
 - [ ] Develop server-side logic for the Pong game to handle gameplay, ball movement, scoring, and player interactions.
 - [ ] Create an API that exposes the necessary resources and endpoints to interact with the Pong game, allowing partial usage of the game via the Command-Line Interface (CLI) and web interface.
 - [ ] Design and implement the API endpoints to support game initialization, player controls, and game state updates.
@@ -131,4 +130,4 @@ an API - Major
 # Points
 - [ ] Major: 7
 - [ ] Minor 7
-### Total: 10.75 / 9.5
+### Total: 11 / 9.5
