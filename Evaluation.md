@@ -124,4 +124,4 @@ details, accessible to logged-in users.
 # Points
 - [ ] Major: 7
 - [ ] Minor 7
-### Total: 11 / 9.5
+### Total: 10.5 / 9.5
